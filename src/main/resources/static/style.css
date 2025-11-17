@@ -1,0 +1,217 @@
+/* --- Layout geral --- */
+body {
+    font-family: sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 620px;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Títulos */
+h1, h2 {
+    text-align: center;
+    color: #1e3a5f;
+    margin-bottom: 20px;
+}
+
+/* --- Cards das tarefas --- */
+.task-card {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 18px;
+    background-color: #fafafa;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.task-card h3 {
+    margin-top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* TAG de tarefa atrasada */
+.overdue-tag {
+    background-color: #e67e22;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+/* Botões de ação */
+.card-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.card-actions button {
+    flex: 1;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+/* Botão Excluir */
+.card-actions .delete-btn {
+    background-color: #b30000;
+}
+
+.card-actions .delete-btn:hover {
+    background-color: #8b0000;
+}
+
+/* --- Formulário --- */
+#form-container {
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 6px;
+    background-color: #fdfdfd;
+}
+
+#new-task-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#new-task-form input,
+#new-task-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Botão padrão */
+button {
+    background-color: #0056b3;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #004494;
+}
+
+/* Botão cancelar */
+#cancel-btn {
+    background-color: #777;
+}
+
+#cancel-btn:hover {
+    background-color: #555;
+}
+
+/* Esconder */
+.hidden {
+    display: none;
+}
+
+/* --- POPUP --- */
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.popup.hidden {
+    display: none;
+}
+
+.popup-content {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.25);
+    animation: fadeIn 0.25s ease-out;
+}
+
+.popup-content h2 {
+    margin-top: 0;
+}
+
+/* Botão do popup */
+#popup-btn {
+    margin-top: 15px;
+    padding: 8px 15px;
+    background: #0056b3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#popup-btn:hover {
+    background: #004494;
+}
+
+/* Botões do popup de confirmação */
+.popup-buttons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-danger {
+    background: #c62828;
+    padding: 10px 14px;
+    border-radius: 6px;
+    color: white;
+    border: none;
+}
+
+.btn-danger:hover {
+    background: #9a1f1f;
+}
+
+.btn-secondary {
+    background: #777;
+    padding: 10px 14px;
+    border-radius: 6px;
+    color: white;
+    border: none;
+}
+
+.btn-secondary:hover {
+    background: #555;
+}
+
+@keyframes fadeIn {
+    from { transform: scale(0.7); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
